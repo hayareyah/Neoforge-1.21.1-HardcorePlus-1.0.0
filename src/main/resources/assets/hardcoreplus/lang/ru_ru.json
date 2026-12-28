@@ -1,0 +1,17 @@
+{
+  "item.hardcoreplus.totem_of_reviving": "Тотем возрождения",
+  "hardcoreplus.configuration.totems": "Тотемы",
+  "hardcoreplus.configuration.spectral_state": "Призрачное состояние",
+  "hardcoreplus.configuration.totem_fail_chance": "Шанс сбоя тотема",
+  "hardcoreplus.configuration.totem_health_restore": "Восстановление здоровья тотемом",
+  "hardcoreplus.configuration.spectral_player_visibility": "Видимость призрачных игроков",
+  "hardcoreplus.configuration.spectral_players_can_attack": "Призрачные игроки могут атаковать",
+  "hardcoreplus.configuration.spectral_players_can_be_hurt": "Призрачные игроки могут получать урон",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_blocks": "Призрачные игроки могут взаимодействовать с блоками",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_items": "Призрачные игроки могут взаимодействовать с предметами",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_entities": "Призрачные игроки могут взаимодействовать с сущностями",
+  "hardcoreplus.configuration.spectral_player_visibility.everyone": "Все",
+  "hardcoreplus.configuration.spectral_player_visibility.nobody": "Никто",
+  "hardcoreplus.configuration.spectral_player_visibility.spectral_players": "Спектральные игроки",
+  "hardcoreplus.configuration.spectral_player_visibility.team_members": "Члены команды"
+}

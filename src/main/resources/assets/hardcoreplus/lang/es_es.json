@@ -1,0 +1,17 @@
+{
+  "item.hardcoreplus.totem_of_reviving": "Tótem de Resurrección",
+  "hardcoreplus.configuration.totems": "Tótems",
+  "hardcoreplus.configuration.spectral_state": "Estado espectral",
+  "hardcoreplus.configuration.spectral_player_visibility.everyone": "Todos",
+  "hardcoreplus.configuration.spectral_player_visibility.nobody": "Nadie",
+  "hardcoreplus.configuration.spectral_player_visibility.spectral_players": "Jugadores Espectrales",
+  "hardcoreplus.configuration.spectral_player_visibility.team_members": "Miembros del Equipo",
+  "hardcoreplus.configuration.totem_fail_chance": "Probabilidad de fallo del tótem",
+  "hardcoreplus.configuration.totem_health_restore": "Restauración de salud del tótem",
+  "hardcoreplus.configuration.spectral_player_visibility": "Visibilidad de los jugadores espectrales",
+  "hardcoreplus.configuration.spectral_players_can_attack": "Los jugadores espectrales pueden atacar",
+  "hardcoreplus.configuration.spectral_players_can_be_hurt": "Los jugadores espectrales pueden recibir daño",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_blocks": "Los jugadores espectrales pueden interactuar con bloques",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_items": "Los jugadores espectrales pueden interactuar con objetos",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_entities": "Los jugadores espectrales pueden interactuar con entidades",
+}

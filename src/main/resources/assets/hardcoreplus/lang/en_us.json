@@ -1,0 +1,18 @@
+{
+  "item.hardcoreplus.totem_of_reviving": "Totem of Reviving",
+
+  "hardcoreplus.configuration.totems": "Totems",
+  "hardcoreplus.configuration.spectral_state": "Spectral State",
+  "hardcoreplus.configuration.spectral_player_visibility.everyone": "Everyone",
+  "hardcoreplus.configuration.spectral_player_visibility.nobody": "Nobody",
+  "hardcoreplus.configuration.spectral_player_visibility.spectral_players": "Spectral Players",
+  "hardcoreplus.configuration.spectral_player_visibility.team_members": "Team Members",
+  "hardcoreplus.configuration.totem_fail_chance": "Totem Failure Chance",
+  "hardcoreplus.configuration.totem_health_restore": "Totem Health Restoration",
+  "hardcoreplus.configuration.spectral_player_visibility": "Spectral Player Visibility",
+  "hardcoreplus.configuration.spectral_players_can_attack": "Spectral Players Can Attack",
+  "hardcoreplus.configuration.spectral_players_can_be_hurt": "Spectral Players Can Be Hurt",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_blocks": "Spectral Players Can Interact With Blocks",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_items": "Spectral Players Can Interact With Items",
+  "hardcoreplus.configuration.spectral_players_can_interact_with_entities": "Spectral Players Can Interact With Entities",
+}
